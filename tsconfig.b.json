@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "rootDir": "./b",
+    "outDir": "dist/b",
+    "types": [],
+
+    "noEmit": true,
+
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "skipLibCheck": true
+  },
+  "include": ["./b/**/*.ts"]
+}
